@@ -1,0 +1,40 @@
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family: 'Segoe UI', Roboto, Arial, sans-serif;background:#3f5a4d;color:#fff;line-height:1.4}
+.site-header{background:#3f5a4d;padding:14px 18px;position:fixed;top:0;left:0;right:0;z-index:20;border-bottom:1px solid rgba(0,0,0,0.2)}
+.site-header .inner{max-width:1200px;margin:0 auto;display:flex;align-items:center;justify-content:space-between}
+.logo{font-weight:700;font-size:28px;letter-spacing:2px}
+.main-nav a{color:#fff;text-decoration:none;margin:0 12px;font-size:16px;opacity:0.95}
+.hero{margin-top:64px;position:relative;overflow:hidden}
+.hero-img{width:100%;height:520px;object-fit:cover;display:block;filter:brightness(0.85)}
+.hero-content{position:absolute;left:60px;top:80px;max-width:760px}
+.hero h1{font-size:64px;line-height:0.95;margin-bottom:18px;color:#fff;font-weight:700}
+.btn.primary{display:inline-block;padding:12px 22px;background:#415a4d;color:#fff;border:1px solid rgba(255,255,255,0.12);text-decoration:none;border-radius:2px;margin-top:8px}
+.section{padding:44px 18px;background:#3f5a4d}
+.section h2{text-align:center;font-size:36px;margin-bottom:18px}
+.service-thumbs{display:flex;gap:18px;justify-content:center;margin:18px 0}
+.service-thumbs img{width:28%;height:160px;object-fit:cover;border:6px solid #3f5a4d}
+.service-buttons{display:flex;justify-content:center;gap:18px;margin-top:12px}
+.service-buttons button{background:transparent;color:#d8e0db;border:1px solid rgba(0,0,0,0.2);padding:12px 22px;cursor:pointer}
+.brands{background:#cfc9c2;padding:14px 0;color:#333}
+.brands-inner{max-width:1100px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;padding:8px 16px}
+.brand-logos{display:flex;gap:18px}
+.brand{background:#fff;padding:8px 18px;border-radius:4px;color:#333}
+.gallery{background:#3f5a4d;padding:24px 18px}
+.gallery-row{display:flex;gap:18px;max-width:1200px;margin:0 auto}
+.gallery-row img{width:50%;height:360px;object-fit:cover;border:6px solid #3f5a4d}
+.about{padding:48px 18px;background:#3f5a4d}
+.about-inner{max-width:1200px;margin:0 auto;display:flex;gap:30px;align-items:center}
+.about-logo{flex:1;font-size:64px;font-weight:700;opacity:0.95}
+.about-text{flex:2;color:#e6efe6}
+.about-text h2{font-size:40px;margin-bottom:10px}
+.mapa iframe{width:80%;height:320px;border:0;display:block;margin:18px auto}
+.site-footer{background:#2e4a3f;padding:20px;color:#fff}
+.foot-inner{max-width:1200px;margin:0 auto;display:flex;justify-content:space-between;align-items:center}
+.contacts a{color:#fff;text-decoration:none}
+@media(max-width:800px){
+  .hero h1{font-size:36px}
+  .service-thumbs img{height:120px}
+  .gallery-row img{height:220px}
+  .about-inner{flex-direction:column;text-align:center}
+  .about-logo{font-size:48px}
+}
